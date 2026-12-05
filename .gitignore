@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.turbo/
+dist/
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+# Real bills, exports and client material never enter Git
+/private/
