@@ -1,0 +1,21 @@
+{
+  "name": "cloud-resources-optimizer",
+  "version": "0.0.0",
+  "private": true,
+  "packageManager": "pnpm@10.15.0",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @cro/web dev",
+    "build": "pnpm --filter @cro/web build",
+    "start": "pnpm --filter @cro/web start",
+    "typecheck": "pnpm --filter @cro/web typecheck",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "verify": "pnpm format:check && pnpm typecheck && pnpm build"
+  },
+  "devDependencies": {
+    "prettier": "3.9.6"
+  }
+}

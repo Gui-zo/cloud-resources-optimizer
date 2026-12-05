@@ -14,12 +14,12 @@ Software companies spending **$20k to $150k a month**, without a FinOps person, 
 
 ## Offer
 
-| Step | Price (to test) | Customer gets |
-| --- | --- | --- |
-| Estimate | Free | Range from an uploaded bill, with evidence levels |
-| Audit | $1,500 / $3,500 / $7,500 by spend (under $25k / to $75k / to $150k) | Resource-level findings, risk, effort, order of work. Refunded if verified annual savings are under 3x the fee |
-| Implementation | 20% of verified savings for 12 months, or a fixed quote | We make or review the changes |
-| Watch | $500/month and up | Monthly review, anomalies, commitment renewals |
+| Step           | Price (to test)                                                     | Customer gets                                                                                                  |
+| -------------- | ------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
+| Estimate       | Free                                                                | Range from an uploaded bill, with evidence levels                                                              |
+| Audit          | $1,500 / $3,500 / $7,500 by spend (under $25k / to $75k / to $150k) | Resource-level findings, risk, effort, order of work. Refunded if verified annual savings are under 3x the fee |
+| Implementation | 20% of verified savings for 12 months, or a fixed quote             | We make or review the changes                                                                                  |
+| Watch          | $500/month and up                                                   | Monthly review, anomalies, commitment renewals                                                                 |
 
 Lead with the fixed-fee audit: it pays at once and needs no argument about which saving came from us. Define "verified saving" in the contract, per finding, before implementation: same resource, usage-adjusted, net of what the customer would have done anyway.
 
@@ -28,12 +28,12 @@ Lead with the fixed-fee audit: it pays at once and needs no argument about which
 Planning assumption: 10% of spend recovered. Revenue from a 20% share over 12 months, before our labor:
 
 | Monthly spend | Saved per month | Our share, 12 months |
-| ---: | ---: | ---: |
-| $5,000 | $500 | $1,200 |
-| $10,000 | $1,000 | $2,400 |
-| $25,000 | $2,500 | $6,000 |
-| $50,000 | $5,000 | $12,000 |
-| $100,000 | $10,000 | $24,000 |
+| ------------: | --------------: | -------------------: |
+|        $5,000 |            $500 |               $1,200 |
+|       $10,000 |          $1,000 |               $2,400 |
+|       $25,000 |          $2,500 |               $6,000 |
+|       $50,000 |          $5,000 |              $12,000 |
+|      $100,000 |         $10,000 |              $24,000 |
 
 At Kiin's US lead cost ($292) and an assumed 5% of leads becoming clients, acquiring one costs about $5,840; at 2%, $14,600. So paid leads roughly break even on gainshare alone at $25k/month, and lose money below it. This is why paid ads come after proof.
 

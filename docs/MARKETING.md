@@ -10,10 +10,10 @@ Costs and confidence levels are in [the research](research/2026-12-01-market.md)
 
 **Stage C, paid tests (after 3 published results), $3,000 once.**
 
-| Test | Budget | Benchmarks imply | Stop if |
-| --- | ---: | --- | --- |
-| Google Search, problem terms ("reduce aws bill") | $1,500 | ~154 clicks, ~3 leads | No qualified upload after $750 |
-| LinkedIn, one country, CTOs at 50 to 300 people | $1,500 | ~5 leads US, ~9 UK, ~8 Germany | No call booked after $1,000 |
+| Test                                             | Budget | Benchmarks imply               | Stop if                        |
+| ------------------------------------------------ | -----: | ------------------------------ | ------------------------------ |
+| Google Search, problem terms ("reduce aws bill") | $1,500 | ~154 clicks, ~3 leads          | No qualified upload after $750 |
+| LinkedIn, one country, CTOs at 50 to 300 people  | $1,500 | ~5 leads US, ~9 UK, ~8 Germany | No call booked after $1,000    |
 
 These samples can show failure, not a reliable cost per client. Continue only if a channel produces an audit.
 

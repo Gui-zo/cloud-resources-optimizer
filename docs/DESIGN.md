@@ -8,6 +8,10 @@ The site is a printed bill being corrected by someone who knows what they are do
 - **Motion.** Strike-throughs draw, totals roll, pages unfold. Everything follows scroll or pointer, works without JavaScript, and stops under reduced motion.
 - **Not here.** Gradient blobs, glass cards, icon grids of three, fake dashboard screenshots, logo walls, stock people, invented counters.
 
+## Built (2026-12-05)
+
+The home page opening, at `apps/web`. Newsreader for statements and notes, IBM Plex Mono for money, IBM Plex Sans for reading; all self-hosted. Paper `#f3efe6`, sheet `#fffdf8`, ink `#1c1b18`, pen `#b03a12`; every text colour passes AA on every background (lowest 4.89:1). Tokens live in `apps/web/src/app/globals.css`. The sample bill saves 17.9%, kept near the evidence in the research.
+
 ## Pages
 
 Home; How it works; What we look for (one page per provider, plus AI spend); Sample proposal (labelled as sample); Pricing; Security and data; Notes (articles); About, with the founder by name; Contact, with form, email and booking; Upload; Proposal; Privacy, Terms, Data processing.

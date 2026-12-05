@@ -14,4 +14,14 @@ Follow docs/DESIGN.md. Before adding a section, ask what a skeptical CTO learns 
 - Motion explains something, works with the keyboard, and stops under reduced motion. The page is complete without JavaScript, except for in-browser parsing.
 - Every page has its own title, description, social image and canonical URL.
 
-Check at 1440, 768, 390 and 320 px, in a real browser, with keyboard only and with reduced motion. Take screenshots and look at them. Compare with DESIGN.md's "Not here" list before calling it done.
+## Verify
+
+`pnpm build && pnpm start`, then `pnpm --filter @cro/web check:site`. It checks 1440, 1152, 768, 390 and 320 px for overflow, overlapping margin notes and a covered heading; the final total; reduced motion and no JavaScript; keyboard reach to the upload box without the pinned total covering it. Extend it when a page or behaviour is added.
+
+A passing script is not enough: open the screenshots in `apps/web/screenshots/` and look at them, especially mid-scroll. Compare with DESIGN.md's "Not here" list before calling it done.
+
+## Known traps
+
+- `vector-effect: non-scaling-stroke` breaks `pathLength` dash animation. Pen strokes are drawn without it.
+- Undrawn strokes with round caps leave a dot; hide them with opacity until drawn.
+- Anything sticky must not cover a focused element (WCAG 2.4.11); `scroll-padding-bottom` on `html` handles the running total.
